@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyTrack Aviation Academy</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <h2>SkyTrack Aviation Academy</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#trainees">Trainees</a></li>
+            <li><a href="#assessment">Assessment</a></li>
+            <li><a href="#apis">HTML5 APIs</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+
+        <h1>Pilot Training and Progress Tracking System</h1>
+
+        <p>
+            Empowering Future Pilots Through Smart Training Management
+        </p>
+
+        <button onclick="openModal()">
+            View Certification Details
+        </button>
+
+    </section>
+
+
+    <!-- Grid Layout -->
+    <section id="programs">
+
+        <h2>Training Programs</h2>
+
+        <div class="grid-container">
+
+            <div class="card">
+                <h3>CPL Training</h3>
+                <p>Duration: 12 Months</p>
+                <p>Total Hours: 200</p>
+            </div>
+
+            <div class="card">
+                <h3>PPL Training</h3>
+                <p>Duration: 6 Months</p>
+                <p>Total Hours: 100</p>
+            </div>
+
+            <div class="card">
+                <h3>Instrument Rating</h3>
+                <p>Duration: 3 Months</p>
+                <p>Total Hours: 50</p>
+            </div>
+
+            <div class="card">
+                <h3>Night Flying</h3>
+                <p>Duration: 2 Months</p>
+                <p>Total Hours: 30</p>
+            </div>
+
+            <div class="card">
+                <h3>Multi Engine</h3>
+                <p>Duration: 4 Months</p>
+                <p>Total Hours: 60</p>
+            </div>
+
+            <div class="card">
+                <h3>Type Rating</h3>
+                <p>Duration: 5 Months</p>
+                <p>Total Hours: 80</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Flexbox Layout -->
+    <section id="trainees">
+
+        <h2>Trainee Dashboard</h2>
+
+        <div class="trainee-container">
+
+            <div class="trainee-card">
+                <h3>Ayush Kumar</h3>
+                <p>Commercial Pilot License</p>
+                <p>Status: Certified</p>
+            </div>
+
+            <div class="trainee-card">
+                <h3>Alisha Verma</h3>
+                <p>Private Pilot License</p>
+                <p>Status: Training</p>
+            </div>
+
+            <div class="trainee-card">
+                <h3>Sneha Patel</h3>
+                <p>Instrument Rating</p>
+                <p>Status: Ongoing</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Assessment Table -->
+    <section id="assessment">
+
+        <h2>Assessment Results</h2>
+
+        <table>
+
+            <tr>
+                <th>Trainee</th>
+                <th>Score</th>
+                <th>Result</th>
+            </tr>
+
+            <tr>
+                <td>Ayush Kumar</td>
+                <td>92</td>
+                <td>Pass</td>
+            </tr>
+
+            <tr>
+                <td>Alisha Verma</td>
+                <td>85</td>
+                <td>Pass</td>
+            </tr>
+
+            <tr>
+                <td>Sneha Patel</td>
+                <td>48</td>
+                <td>Fail</td>
+            </tr>
+
+        </table>
+
+    </section>
+
+
+    <!-- HTML5 APIs -->
+    <section id="apis">
+
+        <h2>HTML5 APIs Demonstration</h2>
+
+
+        <!-- Geolocation API -->
+        <div class="api-box">
+
+            <h3>1. Geolocation API</h3>
+
+            <button onclick="getLocation()">
+                Detect My Location
+            </button>
+
+            <p id="location"></p>
+
+        </div>
+
+
+        <!-- Local Storage API -->
+        <div class="api-box">
+
+            <h3>2. Local Storage API</h3>
+
+            <button onclick="toggleTheme()">
+                Toggle Light / Dark Mode
+            </button>
+
+        </div>
+
+
+        <!-- Session Storage API -->
+        <div class="api-box">
+
+            <h3>3. Session Storage API</h3>
+
+            <input type="text"
+                   id="traineeName"
+                   placeholder="Enter Trainee Name">
+
+            <button onclick="saveSession()">
+                Save Name
+            </button>
+
+            <button onclick="showSession()">
+                Show Saved Name
+            </button>
+
+            <p id="sessionOutput"></p>
+
+        </div>
+
+
+        <!-- Drag and Drop API -->
+        <div class="api-box">
+
+            <h3>4. Drag and Drop API</h3>
+
+            <div id="dragItem"
+                 draggable="true"
+                 ondragstart="drag(event)">
+
+                ✈ Pilot
+
+            </div>
+
+            <div id="dropArea"
+                 ondrop="drop(event)"
+                 ondragover="allowDrop(event)">
+
+                Drop Here
+
+            </div>
+
+        </div>
+
+
+        <!-- Notification API -->
+        <div class="api-box">
+
+            <h3>5. Notification API</h3>
+
+            <button onclick="showNotification()">
+
+                Show Reminder
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Modal -->
+    <div id="myModal" class="modal">
+
+        <div class="modal-content">
+
+            <span class="close"
+                  onclick="closeModal()">
+
+                &times;
+
+            </span>
+
+            <h2>Certification Details</h2>
+
+            <p>Certificate Type: CPL Completion</p>
+
+            <p>Issue Date: 10-Aug-2026</p>
+
+            <p>Expiry Date: 10-Aug-2031</p>
+
+        </div>
+
+    </div>
+
+
+    <!-- Footer -->
+    <footer id="contact">
+
+        <h3>SkyTrack Aviation Academy</h3>
+
+        <p>Pilot Training and Progress Tracking System</p>
+
+        <p>Email: info@skytrackacademy.com</p>
+
+        <p>Phone: +91 XXXXX XXXXX</p>
+
+        <p>Developed by Alisha Verma</p>
+
+        <p>Register Number: 2647108</p>
+
+        <p>© 2026 SkyTrack Aviation Academy. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
