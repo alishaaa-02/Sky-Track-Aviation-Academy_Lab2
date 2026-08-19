@@ -1,7 +1,4 @@
-/* =========================
-   MODAL FUNCTIONS
-========================= */
-
+//  MODAL FUNCTIONS
 function openModal() {
 
     document.getElementById("myModal").style.display = "block";
@@ -31,11 +28,7 @@ window.onclick = function (event) {
 };
 
 
-
-/* =========================
-   GEOLOCATION API
-========================= */
-
+//   GEOLOCATION API
 function getLocation() {
 
     if (navigator.geolocation) {
@@ -108,17 +101,10 @@ function showError(error) {
 }
 
 
-
-/* =========================
-   LOCAL STORAGE API
-   LIGHT / DARK MODE
-========================= */
-
+//   LOCAL STORAGE API LIGHT / DARK MODE
 function toggleTheme() {
 
     document.body.classList.toggle("dark-mode");
-
-
     if (document.body.classList.contains("dark-mode")) {
 
         localStorage.setItem("theme", "dark");
@@ -128,27 +114,18 @@ function toggleTheme() {
     else {
 
         localStorage.setItem("theme", "light");
-
     }
 
 }
 
-
-
-/* =========================
-   SESSION STORAGE API
-========================= */
-
+//   SESSION STORAGE API
 function saveSession() {
-
     let traineeName =
         document.getElementById("traineeName").value;
-
 
     if (traineeName.trim() === "") {
 
         alert("Please enter a trainee name.");
-
         return;
 
     }
@@ -190,12 +167,7 @@ function showSession() {
 
 }
 
-
-
-/* =========================
-   NOTIFICATION API
-========================= */
-
+//   NOTIFICATION API
 function showNotification() {
 
     if (!("Notification" in window)) {
@@ -257,18 +229,12 @@ function showNotification() {
 
 }
 
-
-
-/* =========================
-   APPLY SAVED THEME
-========================= */
+//   APPLY SAVED THEME
 
 window.onload = function () {
 
     let savedTheme =
         localStorage.getItem("theme");
-
-
     if (savedTheme === "dark") {
 
         document.body.classList.add(

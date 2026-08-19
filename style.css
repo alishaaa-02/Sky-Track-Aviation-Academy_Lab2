@@ -1,6 +1,4 @@
-/* =========================
-   GENERAL STYLING
-========================= */
+/*  GENERAL STYLING */
 
 * {
     box-sizing: border-box;
@@ -25,9 +23,7 @@ body {
 }
 
 
-/* =========================
-   NAVIGATION BAR
-========================= */
+/*   NAVIGATION BAR */
 
 nav {
 
@@ -123,26 +119,16 @@ nav a:hover {
 }
 
 
-/* =========================
-   HERO SECTION
-========================= */
+/*   HERO SECTION */
 
 .hero {
-
     min-height: 600px;
-
     display: flex;
-
     align-items: center;
-
     justify-content: space-between;
-
     padding: 80px 10%;
-
     position: relative;
-
     overflow: hidden;
-
     background:
         linear-gradient(
             135deg,
@@ -292,9 +278,9 @@ nav a:hover {
 }
 
 
-/* =========================
-   STATS
-========================= */
+
+ /*   STATS */
+
 
 .stats-section {
 
@@ -355,9 +341,7 @@ nav a:hover {
 }
 
 
-/* =========================
-   SECTION HEADING
-========================= */
+/*   SECTION HEADING */
 
 section {
 
@@ -408,9 +392,9 @@ section {
 }
 
 
-/* =========================
-   TRAINING PROGRAMS
-========================= */
+
+/*   TRAINING PROGRAMS */
+
 
 .grid-container {
 
@@ -497,9 +481,9 @@ section {
 }
 
 
-/* =========================
-   GALLERY
-========================= */
+
+/*   GALLERY */
+
 
 .gallery-section {
 
@@ -622,10 +606,8 @@ section {
 }
 
 
-/* =========================
-   TRAINEES
-========================= */
 
+/*   TRAINEES */
 .trainee-container {
 
     display: flex;
@@ -750,9 +732,9 @@ section {
 }
 
 
-/* =========================
-   ASSESSMENT
-========================= */
+
+/*   ASSESSMENT */
+
 
 .assessment-section {
 
@@ -844,9 +826,7 @@ td {
 }
 
 
-/* =========================
-   API SECTION
-========================= */
+/*   API SECTION */
 
 .api-grid {
 
@@ -945,9 +925,9 @@ td {
 }
 
 
-/* =========================
-   MODAL
-========================= */
+
+/*   MODAL */
+
 
 .modal {
 
@@ -1040,9 +1020,9 @@ td {
 }
 
 
-/* =========================
-   FOOTER
-========================= */
+
+/*   FOOTER */
+
 
 footer {
 
@@ -1102,9 +1082,9 @@ footer p {
 }
 
 
-/* =========================
-   DARK MODE
-========================= */
+
+/*   DARK MODE */
+
 
 .dark-mode {
 
@@ -1270,9 +1250,9 @@ footer p {
 }
 
 
-/* =========================
-   RESPONSIVE DESIGN
-========================= */
+
+/*   RESPONSIVE DESIGN */
+
 
 @media (max-width: 1000px) {
 
