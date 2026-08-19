@@ -1,8 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>SkyTrack Aviation Academy</title>
 
     <link rel="stylesheet" href="style.css">
@@ -10,78 +12,273 @@
 
 <body>
 
-    <!-- Navigation Bar -->
+    <!-- =========================
+         NAVIGATION BAR
+    ========================== -->
+
     <nav>
-        <h2>SkyTrack Aviation Academy</h2>
+
+        <div class="logo">
+            ✈️ SkyTrack
+            <span>Aviation Academy</span>
+        </div>
 
         <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#programs">Programs</a></li>
-            <li><a href="#trainees">Trainees</a></li>
-            <li><a href="#assessment">Assessment</a></li>
-            <li><a href="#apis">HTML5 APIs</a></li>
-            <li><a href="#contact">Contact</a></li>
+
+            <li>
+                <a href="#home">Home</a>
+            </li>
+
+            <li>
+                <a href="#programs">Programs</a>
+            </li>
+
+            <li>
+                <a href="#gallery">Gallery</a>
+            </li>
+
+            <li>
+                <a href="#trainees">Trainees</a>
+            </li>
+
+            <li>
+                <a href="#assessment">Assessment</a>
+            </li>
+
+            <li>
+                <a href="#apis">HTML5 APIs</a>
+            </li>
+
+            <li>
+                <a href="#contact">Contact</a>
+            </li>
+
         </ul>
+
     </nav>
 
 
-    <!-- Hero Section -->
+    <!-- =========================
+         HERO SECTION
+    ========================== -->
+
     <section id="home" class="hero">
 
-        <h1>Pilot Training and Progress Tracking System</h1>
+        <div class="hero-content">
 
-        <p>
-            Empowering Future Pilots Through Smart Training Management
-        </p>
+            <p class="hero-small-title">
+                ✈️ WELCOME TO SKYTRACK
+            </p>
 
-        <button onclick="openModal()">
-            View Certification Details
-        </button>
+            <h1>
+                Pilot Training &<br>
+                <span>Progress Tracking System</span>
+            </h1>
+
+            <p class="hero-description">
+                Empowering future pilots through smart training,
+                structured learning and efficient progress tracking.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#programs" class="primary-button">
+                    Explore Programs
+                </a>
+
+                <button onclick="openModal()" class="secondary-button">
+                    Certification Details
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="hero-plane">
+            ✈️
+        </div>
 
     </section>
 
 
-    <!-- Grid Layout -->
+    <!-- =========================
+         QUICK STATS
+    ========================== -->
+
+    <section class="stats-section">
+
+        <div class="stats-container">
+
+            <div class="stat-card">
+                <h3>6+</h3>
+                <p>Training Programs</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>500+</h3>
+                <p>Flight Hours</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>95%</h3>
+                <p>Success Rate</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>24/7</h3>
+                <p>Training Support</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         TRAINING PROGRAMS
+    ========================== -->
+
     <section id="programs">
 
-        <h2>Training Programs</h2>
+        <div class="section-heading">
+
+            <p>WHAT WE OFFER</p>
+
+            <h2>Training Programs</h2>
+
+            <span>
+                Professional aviation training designed
+                for aspiring pilots.
+            </span>
+
+        </div>
+
 
         <div class="grid-container">
 
             <div class="card">
+
+                <div class="card-icon">
+                    🛫
+                </div>
+
                 <h3>CPL Training</h3>
-                <p>Duration: 12 Months</p>
-                <p>Total Hours: 200</p>
+
+                <p>
+                    Commercial Pilot License training
+                    for professional aviation careers.
+                </p>
+
+                <div class="card-info">
+                    <span>⏱ 12 Months</span>
+                    <span>✈ 200 Hours</span>
+                </div>
+
             </div>
 
+
             <div class="card">
+
+                <div class="card-icon">
+                    🛩️
+                </div>
+
                 <h3>PPL Training</h3>
-                <p>Duration: 6 Months</p>
-                <p>Total Hours: 100</p>
+
+                <p>
+                    Build your foundation in aviation
+                    with Private Pilot License training.
+                </p>
+
+                <div class="card-info">
+                    <span>⏱ 6 Months</span>
+                    <span>✈ 100 Hours</span>
+                </div>
+
             </div>
 
+
             <div class="card">
+
+                <div class="card-icon">
+                    🧭
+                </div>
+
                 <h3>Instrument Rating</h3>
-                <p>Duration: 3 Months</p>
-                <p>Total Hours: 50</p>
+
+                <p>
+                    Learn instrument-based flying
+                    and advanced navigation techniques.
+                </p>
+
+                <div class="card-info">
+                    <span>⏱ 3 Months</span>
+                    <span>✈ 50 Hours</span>
+                </div>
+
             </div>
 
+
             <div class="card">
+
+                <div class="card-icon">
+                    🌙
+                </div>
+
                 <h3>Night Flying</h3>
-                <p>Duration: 2 Months</p>
-                <p>Total Hours: 30</p>
+
+                <p>
+                    Develop the skills required for
+                    safe and confident night operations.
+                </p>
+
+                <div class="card-info">
+                    <span>⏱ 2 Months</span>
+                    <span>✈ 30 Hours</span>
+                </div>
+
             </div>
 
+
             <div class="card">
+
+                <div class="card-icon">
+                    ✈️
+                </div>
+
                 <h3>Multi Engine</h3>
-                <p>Duration: 4 Months</p>
-                <p>Total Hours: 60</p>
+
+                <p>
+                    Gain experience operating aircraft
+                    with multiple engines.
+                </p>
+
+                <div class="card-info">
+                    <span>⏱ 4 Months</span>
+                    <span>✈ 60 Hours</span>
+                </div>
+
             </div>
 
+
             <div class="card">
+
+                <div class="card-icon">
+                    🎓
+                </div>
+
                 <h3>Type Rating</h3>
-                <p>Duration: 5 Months</p>
-                <p>Total Hours: 80</p>
+
+                <p>
+                    Specialized training for operating
+                    specific aircraft types.
+                </p>
+
+                <div class="card-info">
+                    <span>⏱ 5 Months</span>
+                    <span>✈ 80 Hours</span>
+                </div>
+
             </div>
 
         </div>
@@ -89,29 +286,223 @@
     </section>
 
 
-    <!-- Flexbox Layout -->
+    <!-- =========================
+         GALLERY
+    ========================== -->
+
+    <section id="gallery" class="gallery-section">
+
+        <div class="section-heading">
+
+            <p>EXPERIENCE AVIATION</p>
+
+            <h2>SkyTrack Gallery</h2>
+
+            <span>
+                A glimpse into the world of aviation training
+                and pilot development.
+            </span>
+
+        </div>
+
+
+        <div class="gallery-container">
+
+
+            <div class="gallery-item large">
+
+                <img
+                    src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1000&q=80"
+                    alt="Aircraft flying in the sky">
+
+                <div class="gallery-overlay">
+
+                    <h3>Flight Training</h3>
+
+                    <p>
+                        Building confidence in the skies
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="gallery-item">
+
+                <img
+                    src="https://images.unsplash.com/photo-1540962351504-03099e0a754b?auto=format&fit=crop&w=800&q=80"
+                    alt="Aircraft cockpit">
+
+                <div class="gallery-overlay">
+
+                    <h3>Cockpit Training</h3>
+
+                    <p>
+                        Learn from the cockpit
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="gallery-item">
+
+                <img
+                    src="https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&w=800&q=80"
+                    alt="Pilot training">
+
+                <div class="gallery-overlay">
+
+                    <h3>Pilot Training</h3>
+
+                    <p>
+                        Developing aviation skills
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="gallery-item">
+
+                <img
+                    src="https://images.unsplash.com/photo-1517479149777-5f3b1511d5ad?auto=format&fit=crop&w=800&q=80"
+                    alt="Aircraft on runway">
+
+                <div class="gallery-overlay">
+
+                    <h3>Runway Operations</h3>
+
+                    <p>
+                        Precision and safety
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="gallery-item large">
+
+                <img
+                    src="https://images.unsplash.com/photo-1556388158-158ea5ccacbd?auto=format&fit=crop&w=1000&q=80"
+                    alt="Airplane flying">
+
+                <div class="gallery-overlay">
+
+                    <h3>Aviation Excellence</h3>
+
+                    <p>
+                        Turning dreams into careers
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="gallery-item">
+
+                <img
+                    src="https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=800&q=80"
+                    alt="Airplane wing">
+
+                <div class="gallery-overlay">
+
+                    <h3>Above the Clouds</h3>
+
+                    <p>
+                        Reach new heights
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         TRAINEE DASHBOARD
+    ========================== -->
+
     <section id="trainees">
 
-        <h2>Trainee Dashboard</h2>
+        <div class="section-heading">
+
+            <p>TRACKING PROGRESS</p>
+
+            <h2>Trainee Dashboard</h2>
+
+            <span>
+                Monitor pilot training progress and certification status.
+            </span>
+
+        </div>
+
 
         <div class="trainee-container">
 
+
             <div class="trainee-card">
+
+                <div class="trainee-avatar">
+                    👨‍✈️
+                </div>
+
                 <h3>Ayush Kumar</h3>
-                <p>Commercial Pilot License</p>
-                <p>Status: Certified</p>
+
+                <p>
+                    Commercial Pilot License
+                </p>
+
+                <span class="status certified">
+                    ✓ Certified
+                </span>
+
             </div>
 
+
             <div class="trainee-card">
+
+                <div class="trainee-avatar">
+                    👩‍✈️
+                </div>
+
                 <h3>Alisha Verma</h3>
-                <p>Private Pilot License</p>
-                <p>Status: Training</p>
+
+                <p>
+                    Private Pilot License
+                </p>
+
+                <span class="status training">
+                    ● Training
+                </span>
+
             </div>
 
+
             <div class="trainee-card">
+
+                <div class="trainee-avatar">
+                    👩‍✈️
+                </div>
+
                 <h3>Sneha Patel</h3>
-                <p>Instrument Rating</p>
-                <p>Status: Ongoing</p>
+
+                <p>
+                    Instrument Rating
+                </p>
+
+                <span class="status ongoing">
+                    ● Ongoing
+                </span>
+
             </div>
 
         </div>
@@ -119,177 +510,337 @@
     </section>
 
 
-    <!-- Assessment Table -->
-    <section id="assessment">
+    <!-- =========================
+         ASSESSMENT
+    ========================== -->
 
-        <h2>Assessment Results</h2>
+    <section id="assessment" class="assessment-section">
 
-        <table>
+        <div class="section-heading">
 
-            <tr>
-                <th>Trainee</th>
-                <th>Score</th>
-                <th>Result</th>
-            </tr>
+            <p>PERFORMANCE TRACKING</p>
 
-            <tr>
-                <td>Ayush Kumar</td>
-                <td>92</td>
-                <td>Pass</td>
-            </tr>
+            <h2>Assessment Results</h2>
 
-            <tr>
-                <td>Alisha Verma</td>
-                <td>85</td>
-                <td>Pass</td>
-            </tr>
+            <span>
+                Recent assessment performance of trainees.
+            </span>
 
-            <tr>
-                <td>Sneha Patel</td>
-                <td>48</td>
-                <td>Fail</td>
-            </tr>
+        </div>
 
-        </table>
+
+        <div class="table-container">
+
+            <table>
+
+                <tr>
+
+                    <th>Trainee</th>
+                    <th>Score</th>
+                    <th>Result</th>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>Ayush Kumar</td>
+
+                    <td>
+                        <span class="score">
+                            92
+                        </span>
+                    </td>
+
+                    <td>
+                        <span class="result-pass">
+                            ✓ Pass
+                        </span>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>Alisha Verma</td>
+
+                    <td>
+                        <span class="score">
+                            85
+                        </span>
+                    </td>
+
+                    <td>
+                        <span class="result-pass">
+                            ✓ Pass
+                        </span>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>Sneha Patel</td>
+
+                    <td>
+                        <span class="score">
+                            48
+                        </span>
+                    </td>
+
+                    <td>
+                        <span class="result-fail">
+                            ✕ Fail
+                        </span>
+                    </td>
+
+                </tr>
+
+            </table>
+
+        </div>
 
     </section>
 
 
-    <!-- HTML5 APIs -->
+    <!-- =========================
+         HTML5 APIs
+    ========================== -->
+
     <section id="apis">
 
-        <h2>HTML5 APIs Demonstration</h2>
+        <div class="section-heading">
 
+            <p>INTERACTIVE FEATURES</p>
 
-        <!-- Geolocation API -->
-        <div class="api-box">
+            <h2>HTML5 APIs Demonstration</h2>
 
-            <h3>1. Geolocation API</h3>
-
-            <button onclick="getLocation()">
-                Detect My Location
-            </button>
-
-            <p id="location"></p>
+            <span>
+                Demonstrating useful browser APIs in the SkyTrack system.
+            </span>
 
         </div>
 
 
-        <!-- Local Storage API -->
-        <div class="api-box">
-
-            <h3>2. Local Storage API</h3>
-
-            <button onclick="toggleTheme()">
-                Toggle Light / Dark Mode
-            </button>
-
-        </div>
+        <div class="api-grid">
 
 
-        <!-- Session Storage API -->
-        <div class="api-box">
+            <!-- GEOLOCATION -->
 
-            <h3>3. Session Storage API</h3>
+            <div class="api-box">
 
-            <input type="text"
-                   id="traineeName"
-                   placeholder="Enter Trainee Name">
+                <div class="api-icon">
+                    📍
+                </div>
 
-            <button onclick="saveSession()">
-                Save Name
-            </button>
+                <h3>Geolocation API</h3>
 
-            <button onclick="showSession()">
-                Show Saved Name
-            </button>
+                <p>
+                    Detect your current geographical location.
+                </p>
 
-            <p id="sessionOutput"></p>
+                <button onclick="getLocation()">
+                    Detect My Location
+                </button>
 
-        </div>
-
-
-        <!-- Drag and Drop API -->
-        <div class="api-box">
-
-            <h3>4. Drag and Drop API</h3>
-
-            <div id="dragItem"
-                 draggable="true"
-                 ondragstart="drag(event)">
-
-                ✈ Pilot
+                <p id="location"></p>
 
             </div>
 
-            <div id="dropArea"
-                 ondrop="drop(event)"
-                 ondragover="allowDrop(event)">
 
-                Drop Here
+            <!-- LOCAL STORAGE -->
+
+            <div class="api-box">
+
+                <div class="api-icon">
+                    🌙
+                </div>
+
+                <h3>Local Storage API</h3>
+
+                <p>
+                    Save your preferred website theme.
+                </p>
+
+                <button onclick="toggleTheme()">
+                    Toggle Light / Dark Mode
+                </button>
 
             </div>
 
-        </div>
+
+            <!-- SESSION STORAGE -->
+
+            <div class="api-box">
+
+                <div class="api-icon">
+                    💾
+                </div>
+
+                <h3>Session Storage API</h3>
+
+                <p>
+                    Store a trainee name during the current session.
+                </p>
+
+                <input
+                    type="text"
+                    id="traineeName"
+                    placeholder="Enter Trainee Name"
+                >
+
+                <button onclick="saveSession()">
+                    Save Name
+                </button>
+
+                <button onclick="showSession()">
+                    Show Saved Name
+                </button>
+
+                <p id="sessionOutput"></p>
+
+            </div>
 
 
-        <!-- Notification API -->
-        <div class="api-box">
+            <!-- NOTIFICATION -->
 
-            <h3>5. Notification API</h3>
+            <div class="api-box">
 
-            <button onclick="showNotification()">
+                <div class="api-icon">
+                    🔔
+                </div>
 
-                Show Reminder
+                <h3>Notification API</h3>
 
-            </button>
+                <p>
+                    Receive a reminder for your simulator session.
+                </p>
+
+                <button onclick="showNotification()">
+                    Show Reminder
+                </button>
+
+            </div>
 
         </div>
 
     </section>
 
 
-    <!-- Modal -->
+    <!-- =========================
+         MODAL
+    ========================== -->
+
     <div id="myModal" class="modal">
 
         <div class="modal-content">
 
-            <span class="close"
-                  onclick="closeModal()">
-
+            <span
+                class="close"
+                onclick="closeModal()">
                 &times;
-
             </span>
+
+            <div class="certificate-icon">
+                🎓
+            </div>
 
             <h2>Certification Details</h2>
 
-            <p>Certificate Type: CPL Completion</p>
+            <div class="certificate-details">
 
-            <p>Issue Date: 10-Aug-2026</p>
+                <p>
+                    <strong>Certificate Type:</strong>
+                    CPL Completion
+                </p>
 
-            <p>Expiry Date: 10-Aug-2031</p>
+                <p>
+                    <strong>Issue Date:</strong>
+                    10-Aug-2026
+                </p>
+
+                <p>
+                    <strong>Expiry Date:</strong>
+                    10-Aug-2031
+                </p>
+
+                <p>
+                    <strong>Status:</strong>
+                    <span class="certified">
+                        Active
+                    </span>
+                </p>
+
+            </div>
 
         </div>
 
     </div>
 
 
-    <!-- Footer -->
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
     <footer id="contact">
 
-        <h3>SkyTrack Aviation Academy</h3>
+        <div class="footer-content">
 
-        <p>Pilot Training and Progress Tracking System</p>
+            <div>
 
-        <p>Email: info@skytrackacademy.com</p>
+                <h3>
+                    ✈️ SkyTrack Aviation Academy
+                </h3>
 
-        <p>Phone: +91 XXXXX XXXXX</p>
+                <p>
+                    Pilot Training and Progress Tracking System
+                </p>
 
-        <p>Developed by Alisha Verma</p>
+            </div>
 
-        <p>Register Number: 2647108</p>
 
-        <p>© 2026 SkyTrack Aviation Academy. All Rights Reserved.</p>
+            <div>
+
+                <h4>Contact</h4>
+
+                <p>
+                    📧 info@skytrackacademy.com
+                </p>
+
+                <p>
+                    📞 +91 XXXXX XXXXX
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <h4>Developer</h4>
+
+                <p>
+                    Alisha Verma
+                </p>
+
+                <p>
+                    Register Number: 2647108
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 SkyTrack Aviation Academy.
+                All Rights Reserved.
+            </p>
+
+        </div>
 
     </footer>
 
@@ -297,4 +848,5 @@
     <script src="script.js"></script>
 
 </body>
+
 </html>

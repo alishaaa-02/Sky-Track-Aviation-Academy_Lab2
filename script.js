@@ -1,28 +1,40 @@
-/* ===========================
+/* =========================
    MODAL FUNCTIONS
-=========================== */
+========================= */
 
 function openModal() {
+
     document.getElementById("myModal").style.display = "block";
+
 }
+
 
 function closeModal() {
+
     document.getElementById("myModal").style.display = "none";
+
 }
 
-/* Close modal when user clicks outside it */
+
+/* Close modal when clicking outside */
+
 window.onclick = function (event) {
+
     let modal = document.getElementById("myModal");
 
-    if (event.target == modal) {
+    if (event.target === modal) {
+
         modal.style.display = "none";
+
     }
+
 };
 
 
-/* ===========================
+
+/* =========================
    GEOLOCATION API
-=========================== */
+========================= */
 
 function getLocation() {
 
@@ -34,13 +46,16 @@ function getLocation() {
         );
 
     }
+
     else {
 
         document.getElementById("location").innerHTML =
             "Geolocation is not supported by this browser.";
 
     }
+
 }
+
 
 function showPosition(position) {
 
@@ -51,7 +66,9 @@ function showPosition(position) {
 
         "<br><strong>Longitude:</strong> " +
         position.coords.longitude;
+
 }
+
 
 function showError(error) {
 
@@ -64,12 +81,14 @@ function showError(error) {
 
             break;
 
+
         case error.POSITION_UNAVAILABLE:
 
             document.getElementById("location").innerHTML =
                 "Location information unavailable.";
 
             break;
+
 
         case error.TIMEOUT:
 
@@ -78,60 +97,81 @@ function showError(error) {
 
             break;
 
+
         default:
 
             document.getElementById("location").innerHTML =
                 "An unknown error occurred.";
 
     }
+
 }
 
 
-/* ===========================
+
+/* =========================
    LOCAL STORAGE API
-   LIGHT / DARK THEME
-=========================== */
+   LIGHT / DARK MODE
+========================= */
 
 function toggleTheme() {
 
     document.body.classList.toggle("dark-mode");
+
 
     if (document.body.classList.contains("dark-mode")) {
 
         localStorage.setItem("theme", "dark");
 
     }
+
     else {
 
         localStorage.setItem("theme", "light");
 
     }
+
 }
 
 
-/* ===========================
+
+/* =========================
    SESSION STORAGE API
-=========================== */
+========================= */
 
 function saveSession() {
 
-    let traineeName = document.getElementById("traineeName").value;
+    let traineeName =
+        document.getElementById("traineeName").value;
 
-    if (traineeName === "") {
+
+    if (traineeName.trim() === "") {
 
         alert("Please enter a trainee name.");
 
         return;
+
     }
 
-    sessionStorage.setItem("trainee", traineeName);
 
-    alert("Trainee name saved successfully!");
+    sessionStorage.setItem(
+        "trainee",
+        traineeName
+    );
+
+
+    alert(
+        "Trainee name saved successfully!"
+    );
+
 }
+
 
 function showSession() {
 
-    let savedName = sessionStorage.getItem("trainee");
+    let savedName =
+        sessionStorage.getItem("trainee");
+
 
     if (savedName === null) {
 
@@ -139,68 +179,52 @@ function showSession() {
             "No trainee name found.";
 
     }
+
     else {
 
         document.getElementById("sessionOutput").innerHTML =
-            "Saved Name: " + savedName;
+            "<strong>Saved Name:</strong> " +
+            savedName;
 
     }
+
 }
 
 
-/* ===========================
-   DRAG AND DROP API
-=========================== */
 
-function allowDrop(event) {
-
-    event.preventDefault();
-}
-
-function drag(event) {
-
-    event.dataTransfer.setData(
-        "text",
-        event.target.id
-    );
-}
-
-function drop(event) {
-
-    event.preventDefault();
-
-    let data = event.dataTransfer.getData("text");
-
-    event.target.appendChild(
-        document.getElementById(data)
-    );
-}
-
-
-/* ===========================
+/* =========================
    NOTIFICATION API
-=========================== */
+========================= */
 
 function showNotification() {
 
     if (!("Notification" in window)) {
 
-        alert("Notifications are not supported.");
+        alert(
+            "Notifications are not supported by this browser."
+        );
 
         return;
+
     }
+
 
     if (Notification.permission === "granted") {
 
         new Notification(
             "Pilot Training Reminder",
             {
-                body: "Don't forget your simulator session today!"
+                body:
+                    "Don't forget your simulator session today! ✈️"
             }
         );
+
     }
 
-    else if (Notification.permission !== "denied") {
+
+    else if (
+        Notification.permission !== "denied"
+    ) {
 
         Notification.requestPermission()
 
@@ -211,32 +235,46 @@ function showNotification() {
                     new Notification(
                         "Pilot Training Reminder",
                         {
-                            body: "Don't forget your simulator session today!"
+                            body:
+                                "Don't forget your simulator session today! ✈️"
                         }
                     );
+
                 }
+
             });
+
     }
+
 
     else {
 
-        alert("Notification permission denied.");
+        alert(
+            "Notification permission has been denied."
+        );
 
     }
+
 }
 
 
-/* ===========================
+
+/* =========================
    APPLY SAVED THEME
-=========================== */
+========================= */
 
 window.onload = function () {
 
-    let savedTheme = localStorage.getItem("theme");
+    let savedTheme =
+        localStorage.getItem("theme");
+
 
     if (savedTheme === "dark") {
 
-        document.body.classList.add("dark-mode");
+        document.body.classList.add(
+            "dark-mode"
+        );
 
     }
+
 };
